@@ -1,0 +1,14 @@
+{
+  "python_f32": {
+    "macro_f1_train_full": 1.0,
+    "balanced_acc_train_full": 1.0,
+    "accuracy_train_full": 1.0
+  },
+  "simulasi_int8": {
+    "macro_f1_train_full": 1.0,
+    "balanced_acc_train_full": 1.0,
+    "accuracy_train_full": 1.0,
+    "selisih_prob_maks_vs_f32": 1.9024026249148682e-29,
+    "beda_label_vs_f32": 0
+  }
+}

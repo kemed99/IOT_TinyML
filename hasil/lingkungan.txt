@@ -1,0 +1,11 @@
+Python: 3.11.9
+Platform: Windows-10-10.0.26300-SP0
+numpy: 2.2.6
+pandas: 2.3.3
+scipy: 1.17.1
+scikit-learn: 1.9.1
+PyYAML: 6.0.5
+joblib: 1.6.0
+paho-mqtt: 2.1.0
+pyserial: 3.5
+matplotlib: 3.11.1

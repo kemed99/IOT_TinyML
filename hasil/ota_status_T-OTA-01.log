@@ -1,0 +1,8 @@
+jenis,skenario,state_sebelumnya,state,alasan,chunk_diterima,chunk_total,slot_aktif,fw_berjalan
+OTA_LOG,T-OTA-01,IDLE,OFFERED,null,0,2,slot_aktif=B,fw_berjalan=1.0.0
+OTA_LOG,T-OTA-01,OFFERED,DOWNLOADING,null,0,2,slot_aktif=B,fw_berjalan=1.0.0
+OTA_LOG,T-OTA-01,DOWNLOADING,VERIFYING,null,2,2,slot_aktif=B,fw_berjalan=1.0.0
+OTA_LOG,T-OTA-01,VERIFYING,READY_TO_BOOT,null,2,2,slot_aktif=B,fw_berjalan=1.0.0
+OTA_LOG,T-OTA-01,READY_TO_BOOT,REBOOTING,null,2,2,slot_aktif=B,fw_berjalan=1.0.0
+OTA_LOG,T-OTA-01,REBOOTING,SELF_TEST,null,2,2,slot_aktif=B,fw_berjalan=1.0.0
+OTA_LOG,T-OTA-01,SELF_TEST,CONFIRMED,kampanye_selesai,2,2,slot_aktif=B,fw_berjalan=1.0.0

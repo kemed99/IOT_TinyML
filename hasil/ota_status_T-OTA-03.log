@@ -1,0 +1,4 @@
+jenis,skenario,state_sebelumnya,state,alasan,chunk_diterima,chunk_total,slot_aktif,fw_berjalan
+OTA_LOG,T-OTA-03,IDLE,OFFERED,null,0,2,slot_aktif=A,fw_berjalan=1.0.0
+OTA_LOG,T-OTA-03,OFFERED,DOWNLOADING,null,0,2,slot_aktif=A,fw_berjalan=1.0.0
+OTA_LOG,T-OTA-03,DOWNLOADING,FAILED,unduh_tidak_lengkap,1,2,slot_aktif=A,fw_berjalan=1.0.0

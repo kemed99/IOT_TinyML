@@ -1,0 +1,9 @@
+=== AUDIT KEAMANAN KREDENSIAL & KEBERSIHAN REPOSITORI (KELAS 5A) ===
+Berkas teks dipindai (working tree): 88
+Berkas rahasia aktif ditemukan: NONE
+Temuan rahasia/placeholder working tree: 0
+Baris riwayat git dipindai (git log -p --all): 1816
+Berkas rahasia di riwayat git: NONE
+Temuan rahasia riwayat git: 0
+Catatan: Host publik broker HiveMQ (tanpa username/password) mengikuti kontrak_mqtt_v1.0.md dan iot5-enose-a1c3.
+STATUS: LULUS (BERSIH)

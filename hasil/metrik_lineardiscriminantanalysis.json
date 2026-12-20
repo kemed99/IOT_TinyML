@@ -1,0 +1,1810 @@
+{
+  "nama_model": "LinearDiscriminantAnalysis",
+  "lipatan": [
+    {
+      "macro_f1": 0.8333333333333333,
+      "balanced_accuracy": 0.85,
+      "accuracy": 0.8947368421052632,
+      "jumlah_uji": 19,
+      "kelas_hadir_idx": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "kelas_absen_idx": [
+        9,
+        10
+      ],
+      "kelas_absen_nama": [
+        "ace-0.1-eth-1",
+        "ace-1-eth-0.1"
+      ],
+      "lipatan": 0,
+      "batch_uji": [
+        "day-1-morning"
+      ],
+      "param_terpilih": 0.8,
+      "inner_best_macro_f1": 0.7958754208754208,
+      "inner_grid": [
+        {
+          "param": "auto",
+          "mean_inner_macro_f1": 0.6898148148148148
+        },
+        {
+          "param": 0.05,
+          "mean_inner_macro_f1": 0.7264309764309763
+        },
+        {
+          "param": 0.1,
+          "mean_inner_macro_f1": 0.7264309764309763
+        },
+        {
+          "param": 0.2,
+          "mean_inner_macro_f1": 0.6893939393939393
+        },
+        {
+          "param": 0.4,
+          "mean_inner_macro_f1": 0.6893939393939393
+        },
+        {
+          "param": 0.6,
+          "mean_inner_macro_f1": 0.7680976430976431
+        },
+        {
+          "param": 0.8,
+          "mean_inner_macro_f1": 0.7958754208754208
+        }
+      ]
+    },
+    {
+      "macro_f1": 0.6666666666666666,
+      "balanced_accuracy": 0.7272727272727273,
+      "accuracy": 0.7272727272727273,
+      "jumlah_uji": 11,
+      "kelas_hadir_idx": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "kelas_absen_idx": [
+        9
+      ],
+      "kelas_absen_nama": [
+        "ace-0.1-eth-1"
+      ],
+      "lipatan": 1,
+      "batch_uji": [
+        "day-3-morning"
+      ],
+      "param_terpilih": 0.8,
+      "inner_best_macro_f1": 0.8287037037037037,
+      "inner_grid": [
+        {
+          "param": "auto",
+          "mean_inner_macro_f1": 0.7064814814814815
+        },
+        {
+          "param": 0.05,
+          "mean_inner_macro_f1": 0.7175925925925926
+        },
+        {
+          "param": 0.1,
+          "mean_inner_macro_f1": 0.7592592592592593
+        },
+        {
+          "param": 0.2,
+          "mean_inner_macro_f1": 0.787037037037037
+        },
+        {
+          "param": 0.4,
+          "mean_inner_macro_f1": 0.787037037037037
+        },
+        {
+          "param": 0.6,
+          "mean_inner_macro_f1": 0.8148148148148148
+        },
+        {
+          "param": 0.8,
+          "mean_inner_macro_f1": 0.8287037037037037
+        }
+      ]
+    },
+    {
+      "macro_f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "accuracy": 1.0,
+      "jumlah_uji": 10,
+      "kelas_hadir_idx": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "kelas_absen_idx": [
+        4,
+        9,
+        10
+      ],
+      "kelas_absen_nama": [
+        "ace-0.3",
+        "ace-0.1-eth-1",
+        "ace-1-eth-0.1"
+      ],
+      "lipatan": 2,
+      "batch_uji": [
+        "day-2-morning"
+      ],
+      "param_terpilih": "auto",
+      "inner_best_macro_f1": 0.7455026455026454,
+      "inner_grid": [
+        {
+          "param": "auto",
+          "mean_inner_macro_f1": 0.7455026455026454
+        },
+        {
+          "param": 0.05,
+          "mean_inner_macro_f1": 0.6228595478595478
+        },
+        {
+          "param": 0.1,
+          "mean_inner_macro_f1": 0.6228595478595478
+        },
+        {
+          "param": 0.2,
+          "mean_inner_macro_f1": 0.6228595478595478
+        },
+        {
+          "param": 0.4,
+          "mean_inner_macro_f1": 0.6996693121693122
+        },
+        {
+          "param": 0.6,
+          "mean_inner_macro_f1": 0.7413359788359788
+        },
+        {
+          "param": 0.8,
+          "mean_inner_macro_f1": 0.7413359788359788
+        }
+      ]
+    },
+    {
+      "macro_f1": 0.8518518518518517,
+      "balanced_accuracy": 0.8888888888888888,
+      "accuracy": 0.9,
+      "jumlah_uji": 10,
+      "kelas_hadir_idx": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "kelas_absen_idx": [
+        1,
+        5,
+        10
+      ],
+      "kelas_absen_nama": [
+        "eth-0.3",
+        "ace-1",
+        "ace-1-eth-0.1"
+      ],
+      "lipatan": 3,
+      "batch_uji": [
+        "day-2-afternoon"
+      ],
+      "param_terpilih": 0.6,
+      "inner_best_macro_f1": 0.867171717171717,
+      "inner_grid": [
+        {
+          "param": "auto",
+          "mean_inner_macro_f1": 0.8393939393939394
+        },
+        {
+          "param": 0.05,
+          "mean_inner_macro_f1": 0.7560606060606061
+        },
+        {
+          "param": 0.1,
+          "mean_inner_macro_f1": 0.7560606060606061
+        },
+        {
+          "param": 0.2,
+          "mean_inner_macro_f1": 0.7977272727272727
+        },
+        {
+          "param": 0.4,
+          "mean_inner_macro_f1": 0.8255050505050504
+        },
+        {
+          "param": 0.6,
+          "mean_inner_macro_f1": 0.867171717171717
+        },
+        {
+          "param": 0.8,
+          "mean_inner_macro_f1": 0.8571717171717171
+        }
+      ]
+    },
+    {
+      "macro_f1": 0.611111111111111,
+      "balanced_accuracy": 0.5833333333333334,
+      "accuracy": 0.5,
+      "jumlah_uji": 8,
+      "kelas_hadir_idx": [
+        0,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "kelas_absen_idx": [
+        1,
+        2,
+        5,
+        6,
+        8,
+        11
+      ],
+      "kelas_absen_nama": [
+        "eth-0.3",
+        "eth-1",
+        "ace-1",
+        "ace-0.1-eth-0.1",
+        "ace-0.3-eth-0.1",
+        "air"
+      ],
+      "lipatan": 4,
+      "batch_uji": [
+        "day-4-afternoon"
+      ],
+      "param_terpilih": 0.05,
+      "inner_best_macro_f1": 0.8622895622895622,
+      "inner_grid": [
+        {
+          "param": "auto",
+          "mean_inner_macro_f1": 0.8503848003848004
+        },
+        {
+          "param": 0.05,
+          "mean_inner_macro_f1": 0.8622895622895622
+        },
+        {
+          "param": 0.1,
+          "mean_inner_macro_f1": 0.8622895622895622
+        },
+        {
+          "param": 0.2,
+          "mean_inner_macro_f1": 0.8622895622895622
+        },
+        {
+          "param": 0.4,
+          "mean_inner_macro_f1": 0.8622895622895622
+        },
+        {
+          "param": 0.6,
+          "mean_inner_macro_f1": 0.8622895622895622
+        },
+        {
+          "param": 0.8,
+          "mean_inner_macro_f1": 0.8312289562289562
+        }
+      ]
+    }
+  ],
+  "ringkasan_luar": {
+    "macro_f1_rerata": 0.7925925925925925,
+    "macro_f1_std": 0.15570980007094748,
+    "balanced_acc_rerata": 0.8098989898989899,
+    "balanced_acc_std": 0.15980064549743786,
+    "accuracy_rerata": 0.8044019138755981,
+    "accuracy_std": 0.1963208096595874
+  },
+  "oof_agregat": {
+    "macro_f1": 0.7719146594146594,
+    "balanced_accuracy": 0.7777777777777778,
+    "accuracy": 0.8275862068965517,
+    "per_kelas": {
+      "eth-0.1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "eth-0.3": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 4.0
+      },
+      "eth-1": {
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1-score": 0.5454545454545454,
+        "support": 5.0
+      },
+      "ace-0.1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "ace-0.3": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.9230769230769231,
+        "support": 6.0
+      },
+      "ace-1": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 3.0
+      },
+      "ace-0.1-eth-0.1": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 4.0
+      },
+      "ace-0.1-eth-0.3": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 5.0
+      },
+      "ace-0.3-eth-0.1": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 5.0
+      },
+      "ace-0.1-eth-1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "ace-1-eth-0.1": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 3.0
+      },
+      "air": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8.0
+      },
+      "accuracy": 0.8275862068965517,
+      "macro avg": {
+        "precision": 0.7853174603174603,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.7719146594146594,
+        "support": 58.0
+      },
+      "weighted avg": {
+        "precision": 0.8283251231527093,
+        "recall": 0.8275862068965517,
+        "f1-score": 0.8194283685662996,
+        "support": 58.0
+      }
+    },
+    "matriks_kerancuan": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  "oof_prediksi": [
+    {
+      "lipatan": 0,
+      "y_true": 11,
+      "y_pred": 11,
+      "label_true": "air",
+      "label_pred": "air",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 0,
+      "y_pred": 0,
+      "label_true": "eth-0.1",
+      "label_pred": "eth-0.1",
+      "probs": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 2,
+      "y_pred": 2,
+      "label_true": "eth-1",
+      "label_pred": "eth-1",
+      "probs": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 4,
+      "y_pred": 4,
+      "label_true": "ace-0.3",
+      "label_pred": "ace-0.3",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 8,
+      "y_pred": 8,
+      "label_true": "ace-0.3-eth-0.1",
+      "label_pred": "ace-0.3-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 1,
+      "y_pred": 1,
+      "label_true": "eth-0.3",
+      "label_pred": "eth-0.3",
+      "probs": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 5,
+      "y_pred": 5,
+      "label_true": "ace-1",
+      "label_pred": "ace-1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 7,
+      "y_pred": 6,
+      "label_true": "ace-0.1-eth-0.3",
+      "label_pred": "ace-0.1-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 3,
+      "y_pred": 3,
+      "label_true": "ace-0.1",
+      "label_pred": "ace-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 4,
+      "y_pred": 4,
+      "label_true": "ace-0.3",
+      "label_pred": "ace-0.3",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 11,
+      "y_pred": 11,
+      "label_true": "air",
+      "label_pred": "air",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 0,
+      "y_pred": 0,
+      "label_true": "eth-0.1",
+      "label_pred": "eth-0.1",
+      "probs": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 6,
+      "y_pred": 6,
+      "label_true": "ace-0.1-eth-0.1",
+      "label_pred": "ace-0.1-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 1,
+      "y_pred": 1,
+      "label_true": "eth-0.3",
+      "label_pred": "eth-0.3",
+      "probs": [
+        0.0,
+        0.999452,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.000548,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 8,
+      "y_pred": 8,
+      "label_true": "ace-0.3-eth-0.1",
+      "label_pred": "ace-0.3-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 4,
+      "y_pred": 4,
+      "label_true": "ace-0.3",
+      "label_pred": "ace-0.3",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 3,
+      "y_pred": 3,
+      "label_true": "ace-0.1",
+      "label_pred": "ace-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 2,
+      "y_pred": 9,
+      "label_true": "eth-1",
+      "label_pred": "ace-0.1-eth-1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 0,
+      "y_true": 11,
+      "y_pred": 11,
+      "label_true": "air",
+      "label_pred": "air",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "lipatan": 1,
+      "y_true": 11,
+      "y_pred": 11,
+      "label_true": "air",
+      "label_pred": "air",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "lipatan": 1,
+      "y_true": 3,
+      "y_pred": 3,
+      "label_true": "ace-0.1",
+      "label_pred": "ace-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 1,
+      "y_true": 1,
+      "y_pred": 1,
+      "label_true": "eth-0.3",
+      "label_pred": "eth-0.3",
+      "probs": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 1,
+      "y_true": 8,
+      "y_pred": 4,
+      "label_true": "ace-0.3-eth-0.1",
+      "label_pred": "ace-0.3",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 1,
+      "y_true": 7,
+      "y_pred": 7,
+      "label_true": "ace-0.1-eth-0.3",
+      "label_pred": "ace-0.1-eth-0.3",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 1,
+      "y_true": 0,
+      "y_pred": 0,
+      "label_true": "eth-0.1",
+      "label_pred": "eth-0.1",
+      "probs": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 1,
+      "y_true": 6,
+      "y_pred": 6,
+      "label_true": "ace-0.1-eth-0.1",
+      "label_pred": "ace-0.1-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 1,
+      "y_true": 4,
+      "y_pred": 4,
+      "label_true": "ace-0.3",
+      "label_pred": "ace-0.3",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 1,
+      "y_true": 10,
+      "y_pred": 10,
+      "label_true": "ace-1-eth-0.1",
+      "label_pred": "ace-1-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 1,
+      "y_true": 2,
+      "y_pred": 9,
+      "label_true": "eth-1",
+      "label_pred": "ace-0.1-eth-1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 1,
+      "y_true": 5,
+      "y_pred": 10,
+      "label_true": "ace-1",
+      "label_pred": "ace-1-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 2,
+      "y_true": 11,
+      "y_pred": 11,
+      "label_true": "air",
+      "label_pred": "air",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "lipatan": 2,
+      "y_true": 7,
+      "y_pred": 7,
+      "label_true": "ace-0.1-eth-0.3",
+      "label_pred": "ace-0.1-eth-0.3",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 2,
+      "y_true": 3,
+      "y_pred": 3,
+      "label_true": "ace-0.1",
+      "label_pred": "ace-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 2,
+      "y_true": 1,
+      "y_pred": 1,
+      "label_true": "eth-0.3",
+      "label_pred": "eth-0.3",
+      "probs": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 2,
+      "y_true": 0,
+      "y_pred": 0,
+      "label_true": "eth-0.1",
+      "label_pred": "eth-0.1",
+      "probs": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 2,
+      "y_true": 8,
+      "y_pred": 8,
+      "label_true": "ace-0.3-eth-0.1",
+      "label_pred": "ace-0.3-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 2,
+      "y_true": 6,
+      "y_pred": 6,
+      "label_true": "ace-0.1-eth-0.1",
+      "label_pred": "ace-0.1-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 2,
+      "y_true": 2,
+      "y_pred": 2,
+      "label_true": "eth-1",
+      "label_pred": "eth-1",
+      "probs": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 2,
+      "y_true": 5,
+      "y_pred": 5,
+      "label_true": "ace-1",
+      "label_pred": "ace-1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.965142,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.034858,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 2,
+      "y_true": 11,
+      "y_pred": 11,
+      "label_true": "air",
+      "label_pred": "air",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "lipatan": 3,
+      "y_true": 11,
+      "y_pred": 11,
+      "label_true": "air",
+      "label_pred": "air",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "lipatan": 3,
+      "y_true": 11,
+      "y_pred": 11,
+      "label_true": "air",
+      "label_pred": "air",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "lipatan": 3,
+      "y_true": 0,
+      "y_pred": 0,
+      "label_true": "eth-0.1",
+      "label_pred": "eth-0.1",
+      "probs": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 3,
+      "y_true": 7,
+      "y_pred": 7,
+      "label_true": "ace-0.1-eth-0.3",
+      "label_pred": "ace-0.1-eth-0.3",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 3,
+      "y_true": 6,
+      "y_pred": 6,
+      "label_true": "ace-0.1-eth-0.1",
+      "label_pred": "ace-0.1-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        9e-06,
+        0.0,
+        0.999991,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 3,
+      "y_true": 4,
+      "y_pred": 4,
+      "label_true": "ace-0.3",
+      "label_pred": "ace-0.3",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 3,
+      "y_true": 8,
+      "y_pred": 8,
+      "label_true": "ace-0.3-eth-0.1",
+      "label_pred": "ace-0.3-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 3,
+      "y_true": 9,
+      "y_pred": 2,
+      "label_true": "ace-0.1-eth-1",
+      "label_pred": "eth-1",
+      "probs": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 3,
+      "y_true": 3,
+      "y_pred": 3,
+      "label_true": "ace-0.1",
+      "label_pred": "ace-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 3,
+      "y_true": 2,
+      "y_pred": 2,
+      "label_true": "eth-1",
+      "label_pred": "eth-1",
+      "probs": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 4,
+      "y_true": 4,
+      "y_pred": 4,
+      "label_true": "ace-0.3",
+      "label_pred": "ace-0.3",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.971033,
+        0.0,
+        0.028967,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 4,
+      "y_true": 0,
+      "y_pred": 0,
+      "label_true": "eth-0.1",
+      "label_pred": "eth-0.1",
+      "probs": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 4,
+      "y_true": 7,
+      "y_pred": 1,
+      "label_true": "ace-0.1-eth-0.3",
+      "label_pred": "eth-0.3",
+      "probs": [
+        0.0,
+        0.967629,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.032371,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 4,
+      "y_true": 3,
+      "y_pred": 3,
+      "label_true": "ace-0.1",
+      "label_pred": "ace-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 4,
+      "y_true": 10,
+      "y_pred": 10,
+      "label_true": "ace-1-eth-0.1",
+      "label_pred": "ace-1-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 4,
+      "y_true": 10,
+      "y_pred": 8,
+      "label_true": "ace-1-eth-0.1",
+      "label_pred": "ace-0.3-eth-0.1",
+      "probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 4,
+      "y_true": 9,
+      "y_pred": 2,
+      "label_true": "ace-0.1-eth-1",
+      "label_pred": "eth-1",
+      "probs": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "lipatan": 4,
+      "y_true": 9,
+      "y_pred": 2,
+      "label_true": "ace-0.1-eth-1",
+      "label_pred": "eth-1",
+      "probs": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "jumlah_baris_serial": 1276,
+  "uji_acuan": {
+    "jumlah_vektor": 100,
+    "selisih_maks": 6e-08,
+    "selisih_rerata": 6e-10,
+    "beda_label": 0
+  },
+  "waktu_inferensi": {
+    "jumlah_pengulangan": 1000,
+    "min_ms": 0.568,
+    "median_ms": 0.6515,
+    "p95_ms": 0.795,
+    "maks_ms": 0.86,
+    "cache": "panas (setelah 1 pemanasan)",
+    "cpu_mhz": 240
+  },
+  "replay": {
+    "jumlah_cuplikan": 58,
+    "cocok": 58,
+    "akurasi_replay_data_latih_dan_uji": 1.0
+  },
+  "live": {
+    "jumlah_sampel": 20
+  },
+  "ota_onboard": {
+    "T-OTA-01": 7,
+    "T-OTA-02": 4,
+    "T-OTA-03": 3,
+    "T-OTA-04": 7,
+    "T-OTA-05": 7,
+    "T-OTA-06": 2,
+    "T-OTA-07": 7
+  },
+  "ringkasan_papan_raw": {
+    "RINGKASAN_UJI_ACUAN": "model_id=P1-lda-v1,sha256=7b9b79c04d8347b5075166035084cdfc1f5b72be5c7c807396e6ed2d9631bb72,total=100,selisih_maks=0.00000006,selisih_rerata=0.00000000,beda_label=0,ambang_skor=0.0200,ambang_beda=1,status=LULUS",
+    "RINGKASAN_WAKTU_INFERENSI": "n=1000,cpu_mhz=240,cache=panas,min_us=568,median_us=652,p95_us=795,maks_us=860",
+    "RINGKASAN_MODE_REPLAY": "total=58,cocok=58,proporsi=1.0000",
+    "RINGKASAN_MODE_LIVE": "n=20,s00_rerata_lsb=871.85,s00_rentang=[460,1327],s01_rerata_lsb=192.90,s01_rentang=[10,1223]",
+    "RINGKASAN_UJI_OTA_ONBOARD": "skenario=T-OTA-01..07,status=LULUS"
+  }
+}
