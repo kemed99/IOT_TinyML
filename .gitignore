@@ -1,0 +1,30 @@
+# Kredensial dan berkas rahasia lokal (WAJIB dikecualikan sesuai Bab 17)
+.env
+rahasia.toml
+rahasia.local
+firmware/src/rahasia_build.rs
+firmware/.env
+
+# Python / venv / cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Rust build artifacts
+target/
+firmware/target/
+
+# LaTeX intermediate files (selain laporan.tex, laporan.pdf, referensi.bib)
+dok/*.aux
+dok/*.bbl
+dok/*.blg
+dok/*.log
+dok/*.out
+dok/*.toc
+dok/*.lof
+dok/*.lot
+dok/*.fls
+dok/*.fdb_latexmk
+dok/*.synctex.gz
+dok/texput.log

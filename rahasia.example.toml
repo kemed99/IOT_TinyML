@@ -1,0 +1,5 @@
+# Salin menjadi rahasia.toml (masuk .gitignore) untuk skrip uji / penerbit tiruan lokal
+mqtt_user = ""
+mqtt_pass = ""
+wifi_ssid = ""
+wifi_pass = ""

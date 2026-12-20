@@ -1,0 +1,66 @@
+# Konfigurasi Terpusat Pipeline TinyML Kelas 5A — Dataset D1 / Tugas P1
+# Seluruh parameter pelatihan, pembagian data, anggaran memori, dan ambang kuantisasi
+# ditetapkan di berkas ini sebelum penyetelan dan pengujian perangkat.
+
+proyek:
+  nama: "IoT5-5A-Device1-D1"
+  tenant: "a1-c3"
+  device_id: "g01-b01"
+  tugas: "P1"
+  dataset: "D1"
+  dataset_doi: "10.24432/C5BG7G"
+  seed: 20262027
+
+jalur:
+  data_dir: "data"
+  hasil_dir: "hasil"
+  firmware_model_rs: "firmware/src/model.rs"
+  firmware_vektor_rs: "firmware/src/vektor_acuan.rs"
+  firmware_replay_rs: "firmware/src/replay_data.rs"
+
+praproses:
+  sumber_fitur: "features.csv"
+  kolom_grup: "batch"
+  kolom_target: "lab"
+  kolom_id: "exp"
+  penskalaan: "standard"       # StandardScaler dipasang HANYA di dalam lipatan latih
+  eps_skala: 1.0e-8            # pengaman pembagian nol bila simpangan baku konstan
+  klip_z_maks: 12.0            # pembatas nilai ekstrem z-score agar stabil di int8
+
+validasi:
+  protokol: "group_kfold_batch"
+  n_splits_luar: 5
+  n_splits_dalam: 4
+  batch_holdout_utama: "day-4-afternoon"
+
+model:
+  model_id: "P1-lda-v1"
+  garis_dasar:
+    nama: "LogisticRegression"
+    grid_C: [0.01, 0.05, 0.1, 0.5, 1.0, 5.0, 10.0]
+    max_iter: 2000
+  kandidat:
+    - nama: "LinearDiscriminantAnalysis"
+      model_id: "P1-lda-v1"
+      solver: "lsqr"
+      grid_shrinkage: ["auto", 0.05, 0.1, 0.2, 0.4, 0.6, 0.8]
+    - nama: "RidgeClassifier"
+      model_id: "P1-ridge-v1"
+      grid_alpha: [0.1, 1.0, 10.0, 50.0, 100.0]
+    - nama: "LinearSVC_Calibrated"
+      model_id: "P1-linsvc-v1"
+      grid_C: [0.01, 0.1, 1.0, 5.0]
+
+anggaran_perangkat:
+  # Berdasarkan Espressif ESP32-S3 Datasheet v1.9 (512 KB SRAM, 16 MB Flash terverifikasi COM13)
+  bobot_maks_byte: 32768
+  penyangga_kerja_maks_byte: 8192
+  latensi_p95_maks_ms: 10.0
+  frekuensi_cpu_mhz: 240
+
+kuantisasi:
+  skema: "int8_simetris_per_kelas"
+  ambang_selisih_maks_skor: 0.02
+  ambang_beda_label_maks: 1
+  jumlah_vektor_acuan: 100
+  jumlah_pengulangan_waktu: 1000

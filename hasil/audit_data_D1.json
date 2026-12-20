@@ -1,0 +1,82 @@
+{
+  "checksum_terverifikasi": {
+    "features.csv": true,
+    "rawdata.csv.gz": true,
+    "gas+sensor+array+under+flow+modulation.zip": true
+  },
+  "features_baris": 58,
+  "features_kolom_total": 439,
+  "features_kolom_meta": 7,
+  "features_kolom_fitur": 432,
+  "features_nan": 0,
+  "features_inf": 0,
+  "features_min": -0.10879,
+  "features_max": 6.12976,
+  "distribusi_lab": {
+    "eth-0.1": 6,
+    "eth-0.3": 4,
+    "eth-1": 5,
+    "ace-0.1": 6,
+    "ace-0.3": 6,
+    "ace-1": 3,
+    "ace-0.1-eth-0.1": 4,
+    "ace-0.1-eth-0.3": 5,
+    "ace-0.3-eth-0.1": 5,
+    "ace-0.1-eth-1": 3,
+    "ace-1-eth-0.1": 3,
+    "air": 8
+  },
+  "distribusi_gas": {
+    "mixture": 20,
+    "ethanol": 15,
+    "acetone": 15,
+    "air": 8
+  },
+  "distribusi_batch": {
+    "day-1-morning": 19,
+    "day-3-morning": 11,
+    "day-2-morning": 10,
+    "day-2-afternoon": 10,
+    "day-4-afternoon": 8
+  },
+  "rawdata": {
+    "total_baris_data": 928,
+    "jumlah_kolom": 7509,
+    "kolom_sinyal": 7500,
+    "jumlah_exp_unik": 58,
+    "daftar_sensor": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "daftar_batch": [
+      "day-1-morning",
+      "day-2-afternoon",
+      "day-2-morning",
+      "day-3-morning",
+      "day-4-afternoon"
+    ],
+    "nan_count": 0,
+    "inf_count": 0,
+    "sinyal_min": -0.15177,
+    "sinyal_max": 6.09739
+  },
+  "ukuran_berkas_byte": {
+    "features.csv": 206294,
+    "rawdata.csv.gz": 4759977,
+    "gas+sensor+array+under+flow+modulation.zip": 4790478
+  }
+}
