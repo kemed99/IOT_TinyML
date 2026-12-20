@@ -10,7 +10,7 @@ Direktori ini berisi seluruh artefak sisi tepi (*edge*) **Kelas 5A** untuk **Dev
 - **Dosen Pengampu:** Ahmad Radhy, S.Si., M.Si.
 - **Peran / Perangkat:** Kelas 5A — Device 1 (`device_id`: `g01-b01`, `tenant`: `a1-c3`, Dataset: D1 / Tugas P1)
 - **Anggota & Pembagian Kerja Sebenarnya:**
-  - **Zhafran Ahmed Luxmahdy (NRP 2042241027):** mengunduh dan mengaudit dataset UCI D1 (`src/muat.py`, `data/kartu_data_D1.md`), membekukan manifes uji (`src/bekukan_manifes.py`), merancang pra-pemrosesan bebas kebocoran & pelatihan nested `GroupKFold` (`src/praproses.py`, `src/latih.py`, `src/evaluasi.py`), mengimplementasikan ekspor kuantisasi `int8` otomatis (`tools/ekspor_bobot.py`, `tools/buat_vektor_acuan.py`), membangun firmware Rust `no_std` ESP32-S3 (`firmware/`), melakukan *deployment* & pengambilan log uji pada papan ESP32-S3 (`COM13`), serta menyusun grafik `gnuplot`, laporan `dok/laporan.tex`, dan rangkuman `.md`.
+  - **Zhafran Ahmed Luxmahdy (NRP 2042241027)** dan **Rahma Aulia (NRP 2042241056)** (Kelas 5A — Device 1 / Data 1): mengunduh dan mengaudit dataset UCI D1 (`src/muat.py`, `data/kartu_data_D1.md`), membekukan manifes uji (`src/bekukan_manifes.py`), merancang pra-pemrosesan bebas kebocoran & pelatihan nested `GroupKFold` (`src/praproses.py`, `src/latih.py`, `src/evaluasi.py`), mengimplementasikan ekspor kuantisasi `int8` otomatis (`tools/ekspor_bobot.py`, `tools/buat_vektor_acuan.py`), membangun firmware Rust `no_std` ESP32-S3 (`firmware/`), melakukan *deployment* & pengambilan log uji pada papan ESP32-S3 (`COM13`), serta menyusun grafik `gnuplot`, laporan `dok/laporan.tex`, dan rangkuman `.md`.
 
 ---
 

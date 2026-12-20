@@ -1,6 +1,6 @@
 # Rangkuman Penugasan Teknologi IoT — Kelas 5A (Device 1 / Data 1)
 
-**Identitas:** Zhafran Ahmed Luxmahdy (NRP `2042241027`)  
+**Identitas:** Zhafran Ahmed Luxmahdy (NRP `2042241027`), Rahma Aulia (NRP `2042241056`)  
 **Peran Sistem:** Kelas 5A (Edge, Embedded Rust, TinyML) — `device_id`: `g01-b01`, `tenant`: `a1-c3`  
 **Dataset & Tugas:** D1 (*Gas Sensor Array Under Flow Modulation*, UCI `id=308`, DOI `10.24432/C5BG7G`, CC BY 4.0) / Tugas **P1** (klasifikasi 12 kelas gas)  
 **Target Perangkat Keras:** ESP32-S3 (`revision v0.2`, Flash 16 MB, 40 MHz, MAC `e8:3d:c1:f1:bb:30`) pada port **`COM13`**  
